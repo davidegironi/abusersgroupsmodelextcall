@@ -1,9 +1,9 @@
-﻿using System;
-using AB.Permissions.Model;
+﻿using AB.Permissions.Model;
 using AB.Permissions.Model.Entity;
 using AB.UsersGroups.Model;
 using AB.UsersGroups.Model.Entity;
 using NUnit.Framework;
+using System;
 
 namespace AB.Data.Model.ExtCall.Test
 {
