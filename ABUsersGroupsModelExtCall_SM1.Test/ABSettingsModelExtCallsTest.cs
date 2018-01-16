@@ -1,9 +1,10 @@
-﻿using System;
-using AB.Settings.Model;
+﻿using AB.Settings.Model;
 using AB.Settings.Model.Entity;
 using AB.UsersGroups.Model;
 using AB.UsersGroups.Model.Entity;
 using NUnit.Framework;
+using System;
+using System.IO;
 
 namespace AB.Data.Model.ExtCall.Test
 {
@@ -15,6 +16,8 @@ namespace AB.Data.Model.ExtCall.Test
 
         public ABSettingsModelExtCallsTest()
         {
+            Directory.SetCurrentDirectory(TestContext.CurrentContext.TestDirectory);
+
             settingsmodel = new ABSettingsModel(true);
             usersgroupsmodel = new ABUsersGroupsModel(true);
         }
@@ -29,7 +32,7 @@ namespace AB.Data.Model.ExtCall.Test
             users.users_username = users_username;
             users.users_displayname = users_displayname;
             usersgroupsmodel.Users.Add(users);
-            
+
             string applications_name = GetRandomString(8);
             set_applications applications = new set_applications();
             applications.applications_name = applications_name;

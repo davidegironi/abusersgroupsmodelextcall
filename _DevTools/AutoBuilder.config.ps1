@@ -6,7 +6,7 @@ $solutionName = "ABUsersGroupsModelExtCall"
 $versionMajor = "1"
 $versionMinor = "1"
 $versionBuild = GetVersionBuild
-$versionRevision = "2"
+$versionRevision = "3"
 #build version number
 $assemblyVersion = GetVersion $versionMajor $versionMinor $versionBuild $versionRevision
 $fileVersion = $assemblyVersion
@@ -43,25 +43,13 @@ $builds = @(
 				Name = "ABUsersGroupsModelExtCall_PM1.Test";
 			},
 			@{
-				Name = "ABUsersGroupsModelExtCall_PM1.TestConsole";
-			},
-			@{
 				Name = "ABUsersGroupsModelExtCall_SM1.Test";
-			},
-			@{
-				Name = "ABUsersGroupsModelExtCall_SM1.TestConsole";
 			},
 			@{
 				Name = "ABUsersGroupsModelExtCall_UPLDAPM1.Test";
 			},
 			@{
-				Name = "ABUsersGroupsModelExtCall_UPLDAPM1.TestConsole";
-			},
-			@{
 				Name = "ABUsersGroupsModelExtCall_UPM1.Test";
-			},
-			@{
-				Name = "ABUsersGroupsModelExtCall_UPM1.TestConsole";
 			}
 		);
 		#files to include in the release binary package

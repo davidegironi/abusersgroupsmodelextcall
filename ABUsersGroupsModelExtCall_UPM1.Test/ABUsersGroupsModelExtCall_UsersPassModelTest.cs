@@ -1,11 +1,11 @@
-﻿using System;
-using System.Linq;
-using AB.UsersGroups.Model;
+﻿using AB.UsersGroups.Model;
 using AB.UsersGroups.Model.Entity;
 using AB.UsersPass.Model;
 using AB.UsersPass.Model.Entity;
 using AB.UsersPass.Model.Helpers;
 using NUnit.Framework;
+using System;
+using System.IO;
 
 namespace AB.Data.Model.ExtCall.Test
 {
@@ -17,6 +17,8 @@ namespace AB.Data.Model.ExtCall.Test
 
         public ABUsersGroupsModelExtCall_UsersPassModelTest()
         {
+            Directory.SetCurrentDirectory(TestContext.CurrentContext.TestDirectory);
+
             userspassmodel = new ABUsersPassModel(true);
             usersgroupsmodel = new ABUsersGroupsModel(true);
         }

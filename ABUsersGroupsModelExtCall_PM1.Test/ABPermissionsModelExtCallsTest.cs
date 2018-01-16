@@ -4,6 +4,7 @@ using AB.UsersGroups.Model;
 using AB.UsersGroups.Model.Entity;
 using NUnit.Framework;
 using System;
+using System.IO;
 
 namespace AB.Data.Model.ExtCall.Test
 {
@@ -15,6 +16,8 @@ namespace AB.Data.Model.ExtCall.Test
 
         public ABPermissionsModelExtCallsTest()
         {
+            Directory.SetCurrentDirectory(TestContext.CurrentContext.TestDirectory);
+
             permissionsmodel = new ABPermissionsModel(true);
             usersgroupsmodel = new ABUsersGroupsModel(true);
         }

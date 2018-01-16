@@ -1,31 +1,23 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio 14
-VisualStudioVersion = 14.0.25123.0
+VisualStudioVersion = 14.0.25420.1
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABUsersGroupsModelExtCall_PM1", "ABUsersGroupsModelExtCall_PM1\ABUsersGroupsModelExtCall_PM1.csproj", "{9208CB1D-9B79-43B1-89B9-EAF59D683E63}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABUsersGroupsModelExtCall_PM1.Test", "ABUsersGroupsModelExtCall_PM1.Test\ABUsersGroupsModelExtCall_PM1.Test.csproj", "{3B480AD6-9118-4AF3-899B-3D16A69DB7EF}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABUsersGroupsModelExtCall_PM1.TestConsole", "ABUsersGroupsModelExtCall_PM1.TestConsole\ABUsersGroupsModelExtCall_PM1.TestConsole.csproj", "{2697A573-D4B3-4868-A52D-013CEAA879A1}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABUsersGroupsModelExtCall_SM1", "ABUsersGroupsModelExtCall_SM1\ABUsersGroupsModelExtCall_SM1.csproj", "{D8AAD328-09FF-4069-99AD-8B5AD966855F}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABUsersGroupsModelExtCall_SM1.Test", "ABUsersGroupsModelExtCall_SM1.Test\ABUsersGroupsModelExtCall_SM1.Test.csproj", "{E2234DBA-C665-49A0-91FF-3956C8F7C17D}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABUsersGroupsModelExtCall_SM1.TestConsole", "ABUsersGroupsModelExtCall_SM1.TestConsole\ABUsersGroupsModelExtCall_SM1.TestConsole.csproj", "{5B9CC3FD-9DE4-4342-A819-E8DCD6AA7FA3}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABUsersGroupsModelExtCall_UPLDAPM1", "ABUsersGroupsModelExtCall_UPLDAPM1\ABUsersGroupsModelExtCall_UPLDAPM1.csproj", "{A85296C9-53C2-4124-B39C-7E13E71E0D97}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABUsersGroupsModelExtCall_UPLDAPM1.Test", "ABUsersGroupsModelExtCall_UPLDAPM1.Test\ABUsersGroupsModelExtCall_UPLDAPM1.Test.csproj", "{2D5DB53E-D75C-43CB-865E-C27EEA0E20C7}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABUsersGroupsModelExtCall_UPLDAPM1.TestConsole", "ABUsersGroupsModelExtCall_UPLDAPM1.TestConsole\ABUsersGroupsModelExtCall_UPLDAPM1.TestConsole.csproj", "{9442800E-91F8-49A7-9EED-335924821DAF}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABUsersGroupsModelExtCall_UPM1", "ABUsersGroupsModelExtCall_UPM1\ABUsersGroupsModelExtCall_UPM1.csproj", "{5638D3A0-1769-4BE2-904B-7BB4821726DB}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABUsersGroupsModelExtCall_UPM1.Test", "ABUsersGroupsModelExtCall_UPM1.Test\ABUsersGroupsModelExtCall_UPM1.Test.csproj", "{171D1908-32D8-4497-A2B2-362B787392C6}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABUsersGroupsModelExtCall_UPM1.TestConsole", "ABUsersGroupsModelExtCall_UPM1.TestConsole\ABUsersGroupsModelExtCall_UPM1.TestConsole.csproj", "{F738F327-A78B-401D-B23C-BA26655DBC4A}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -41,10 +33,6 @@ Global
 		{3B480AD6-9118-4AF3-899B-3D16A69DB7EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3B480AD6-9118-4AF3-899B-3D16A69DB7EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3B480AD6-9118-4AF3-899B-3D16A69DB7EF}.Release|Any CPU.Build.0 = Release|Any CPU
-		{2697A573-D4B3-4868-A52D-013CEAA879A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{2697A573-D4B3-4868-A52D-013CEAA879A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{2697A573-D4B3-4868-A52D-013CEAA879A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{2697A573-D4B3-4868-A52D-013CEAA879A1}.Release|Any CPU.Build.0 = Release|Any CPU
 		{D8AAD328-09FF-4069-99AD-8B5AD966855F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{D8AAD328-09FF-4069-99AD-8B5AD966855F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D8AAD328-09FF-4069-99AD-8B5AD966855F}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -53,10 +41,6 @@ Global
 		{E2234DBA-C665-49A0-91FF-3956C8F7C17D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E2234DBA-C665-49A0-91FF-3956C8F7C17D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E2234DBA-C665-49A0-91FF-3956C8F7C17D}.Release|Any CPU.Build.0 = Release|Any CPU
-		{5B9CC3FD-9DE4-4342-A819-E8DCD6AA7FA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{5B9CC3FD-9DE4-4342-A819-E8DCD6AA7FA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{5B9CC3FD-9DE4-4342-A819-E8DCD6AA7FA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{5B9CC3FD-9DE4-4342-A819-E8DCD6AA7FA3}.Release|Any CPU.Build.0 = Release|Any CPU
 		{A85296C9-53C2-4124-B39C-7E13E71E0D97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{A85296C9-53C2-4124-B39C-7E13E71E0D97}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A85296C9-53C2-4124-B39C-7E13E71E0D97}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -65,10 +49,6 @@ Global
 		{2D5DB53E-D75C-43CB-865E-C27EEA0E20C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2D5DB53E-D75C-43CB-865E-C27EEA0E20C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2D5DB53E-D75C-43CB-865E-C27EEA0E20C7}.Release|Any CPU.Build.0 = Release|Any CPU
-		{9442800E-91F8-49A7-9EED-335924821DAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{9442800E-91F8-49A7-9EED-335924821DAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{9442800E-91F8-49A7-9EED-335924821DAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{9442800E-91F8-49A7-9EED-335924821DAF}.Release|Any CPU.Build.0 = Release|Any CPU
 		{5638D3A0-1769-4BE2-904B-7BB4821726DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{5638D3A0-1769-4BE2-904B-7BB4821726DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5638D3A0-1769-4BE2-904B-7BB4821726DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -77,10 +57,6 @@ Global
 		{171D1908-32D8-4497-A2B2-362B787392C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{171D1908-32D8-4497-A2B2-362B787392C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{171D1908-32D8-4497-A2B2-362B787392C6}.Release|Any CPU.Build.0 = Release|Any CPU
-		{F738F327-A78B-401D-B23C-BA26655DBC4A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{F738F327-A78B-401D-B23C-BA26655DBC4A}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{F738F327-A78B-401D-B23C-BA26655DBC4A}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{F738F327-A78B-401D-B23C-BA26655DBC4A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
