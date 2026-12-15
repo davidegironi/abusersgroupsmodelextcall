@@ -1,7 +1,15 @@
 ﻿using AB.Permissions.Model;
+#if NETFRAMEWORK
 using AB.Permissions.Model.Entity;
+#else
+using AB.Permissions.Model.Entity.Models;
+#endif
 using AB.UsersGroups.Model;
+#if NETFRAMEWORK
 using AB.UsersGroups.Model.Entity;
+#else
+using AB.UsersGroups.Model.Entity.Models;
+#endif
 using NUnit.Framework;
 using System;
 using System.IO;
@@ -63,11 +71,11 @@ namespace AB.Data.Model.ExtCall.Test
 
             permissionsmodel.PermissionsMembers.Add(permissionsmembers);
 
-            Assert.IsFalse(usersgroupsmodel.Users.CanRemove(users));
+            Assert.That(usersgroupsmodel.Users.CanRemove(users), Is.EqualTo(false));
 
             permissionsmodel.PermissionsMembers.Remove(permissionsmembers);
 
-            Assert.IsTrue(usersgroupsmodel.Users.CanRemove(users));
+            Assert.That(usersgroupsmodel.Users.CanRemove(users), Is.EqualTo(true));
 
             ugp_permissionsmembers permissionsmembers2 = new ugp_permissionsmembers();
             permissionsmembers2.permissions_id = permissions.permissions_id;
@@ -77,11 +85,11 @@ namespace AB.Data.Model.ExtCall.Test
 
             permissionsmodel.PermissionsMembers.Add(permissionsmembers2);
 
-            Assert.IsFalse(usersgroupsmodel.Groups.CanRemove(groups));
+            Assert.That(usersgroupsmodel.Groups.CanRemove(groups), Is.EqualTo(false));
 
             permissionsmodel.PermissionsMembers.Remove(permissionsmembers2);
 
-            Assert.IsTrue(usersgroupsmodel.Groups.CanRemove(groups));
+            Assert.That(usersgroupsmodel.Groups.CanRemove(groups), Is.EqualTo(true));
 
             usersgroupsmodel.Users.Remove(users);
             usersgroupsmodel.Groups.Remove(groups);

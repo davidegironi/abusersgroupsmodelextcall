@@ -1,7 +1,15 @@
 ﻿using AB.UsersGroups.Model;
+#if NETFRAMEWORK
 using AB.UsersGroups.Model.Entity;
+#else
+using AB.UsersGroups.Model.Entity.Models;
+#endif
 using AB.UsersPass.Model;
+#if NETFRAMEWORK
 using AB.UsersPass.Model.Entity;
+#else
+using AB.UsersPass.Model.Entity.Models;
+#endif
 using AB.UsersPass.Model.Helpers;
 using NUnit.Framework;
 using System;
@@ -40,11 +48,11 @@ namespace AB.Data.Model.ExtCall.Test
 
             ugp_users user = usersgroupsmodel.Users.FirstOrDefault(r => r.users_id == passusers.users_id);
 
-            Assert.IsFalse(usersgroupsmodel.Users.CanRemove(user));
+            Assert.That(usersgroupsmodel.Users.CanRemove(user), Is.EqualTo(false));
 
             userspassmodel.PassUsers.Remove(passusers);
 
-            Assert.IsTrue(usersgroupsmodel.Users.CanRemove(user));
+            Assert.That(usersgroupsmodel.Users.CanRemove(user), Is.EqualTo(true));
 
             usersgroupsmodel.Users.Remove(user);
         }

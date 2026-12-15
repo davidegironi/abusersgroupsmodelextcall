@@ -1,7 +1,15 @@
 ﻿using AB.UsersGroups.Model;
+#if NETFRAMEWORK
 using AB.UsersGroups.Model.Entity;
-using AB.UsersPermissions.Model;
-using AB.UsersPermissions.Model.Entity;
+#else
+using AB.UsersGroups.Model.Entity.Models;
+#endif
+using AB.UsersPermissionsLDAP.Model;
+#if NETFRAMEWORK
+using AB.UsersPermissionsLDAP.Model.Entity;
+#else
+using AB.UsersPermissionsLDAP.Model.Entity.Models;
+#endif
 using NUnit.Framework;
 using System;
 using System.IO;
@@ -40,11 +48,11 @@ namespace AB.Data.Model.ExtCall.Test
 
             ugp_users user = usersgroupsmodel.Users.FirstOrDefault(r => r.users_id == ldapusers.users_id);
 
-            Assert.IsFalse(usersgroupsmodel.Users.CanRemove(user));
+            Assert.That(usersgroupsmodel.Users.CanRemove(user), Is.EqualTo(false));
 
             userspermissionsldapmodel.LDAPUsers.Remove(ldapusers);
 
-            Assert.IsTrue(usersgroupsmodel.Users.CanRemove(user));
+            Assert.That(usersgroupsmodel.Users.CanRemove(user), Is.EqualTo(true));
 
             usersgroupsmodel.Users.Remove(user);
         }

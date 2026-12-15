@@ -1,7 +1,15 @@
 ﻿using AB.Settings.Model;
+#if NETFRAMEWORK
 using AB.Settings.Model.Entity;
+#else
+using AB.Settings.Model.Entity.Models;
+#endif
 using AB.UsersGroups.Model;
+#if NETFRAMEWORK
 using AB.UsersGroups.Model.Entity;
+#else
+using AB.UsersGroups.Model.Entity.Models;
+#endif
 using NUnit.Framework;
 using System;
 using System.IO;

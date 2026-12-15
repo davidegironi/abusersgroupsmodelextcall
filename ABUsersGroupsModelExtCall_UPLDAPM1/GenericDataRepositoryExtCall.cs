@@ -5,7 +5,7 @@
 // Please refer to LICENSE file for licensing information.
 #endregion
 
-using AB.UsersPermissions.Model;
+using AB.UsersPermissionsLDAP.Model;
 using System.Linq;
 
 namespace AB.Data.Model.ExtCall
