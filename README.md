@@ -1,7 +1,7 @@
 About
 ===
 
-**ABUsersGroupsModelExtCall** projects tests the extentions calls capabilities of user groups permissions models.
+**ABUsersGroupsModelExtCall** demonstrates and tests repository extension calls for user, settings, LDAP, and permission models.
 
 ## Development
 
