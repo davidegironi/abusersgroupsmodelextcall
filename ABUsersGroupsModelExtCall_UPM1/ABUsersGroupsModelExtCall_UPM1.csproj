@@ -19,7 +19,7 @@
     <PackageTags>datamodel, extcall</PackageTags>
     <PackageProjectUrl>https://github.com/davidegironi/abusersgroupsmodelextcall</PackageProjectUrl>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-    <PackageIcon>ico_muggui.png</PackageIcon>
+    <PackageIcon>ico_muglib.png</PackageIcon>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryType>git</RepositoryType>
@@ -35,7 +35,7 @@
       <PackagePath>
       </PackagePath>
     </None>
-    <None Include="Resources\Images\ico_muggui.png">
+    <None Include="Resources\Images\ico_muglib.png">
       <Pack>True</Pack>
       <PackagePath>
       </PackagePath>
