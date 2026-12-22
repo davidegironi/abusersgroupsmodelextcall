@@ -3,10 +3,10 @@
     <TargetFrameworks>net472;netcoreapp3.1;net8.0</TargetFrameworks>
     <RootNamespace>AB.Data.Model.ExtCall</RootNamespace>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <Version>1.2.32420.1</Version>
-    <AssemblyVersion>1.2.32420.1</AssemblyVersion>
-    <FileVersion>1.2.32420.1</FileVersion>
-    <PackageVersion>1.2.32420.1</PackageVersion>
+    <Version>1.2.32421.1</Version>
+    <AssemblyVersion>1.2.32421.1</AssemblyVersion>
+    <FileVersion>1.2.32421.1</FileVersion>
+    <PackageVersion>1.2.32421.1</PackageVersion>
     <AssemblyTitle>ABUsersGroupsModelExtCall_PM1</AssemblyTitle>
     <Title>UsersGroups model extcall PM1</Title>
     <Product>UsersGroups model extcall PM1</Product>
@@ -42,6 +42,6 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="AvioBrain.PermissionsModel" Version="1.3.32420.1" />
+    <PackageReference Include="AvioBrain.PermissionsModel" Version="1.3.32421.1" />
   </ItemGroup>
 </Project>
